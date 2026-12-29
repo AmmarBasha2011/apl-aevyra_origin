@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة aevyra_origin للغة APL
 
 مكتبة aevyra_origin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aevyra_origin`.
